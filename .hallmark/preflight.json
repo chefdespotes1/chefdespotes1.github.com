@@ -1,0 +1,36 @@
+{
+  "target": "Documentation reader website with French and English language selection",
+  "preserve": [
+    {
+      "source": "README.md:1-7",
+      "fact": "The project is Project Memory Framework; it is a Markdown-first memory layer and has no current web runtime."
+    },
+    {
+      "source": ".memory/project.md:7-9",
+      "fact": "The project currently documents itself as portable Markdown with no runtime."
+    },
+    {
+      "source": ".memory/cache/files-index.md:5-12",
+      "fact": "Existing docs, templates, prompts, and memory files are the documentation content and navigation evidence."
+    },
+    {
+      "source": "docs/README.md:1-9",
+      "fact": "The documentation has five English topic pages plus a documentation index."
+    }
+  ],
+  "introduce": [
+    "A responsive documentation-reading site with explicit English/French switching.",
+    "A readable navigation and content layout driven by the existing Markdown documentation.",
+    "A lightweight static implementation suited to this repository, with no assumed framework or existing brand assets."
+  ],
+  "environment": {
+    "existing_web_stack": "None found in the repository root.",
+    "node_available": "v24.15.0",
+    "existing_visual_assets": "None found during root inspection."
+  },
+  "content_constraints": [
+    "Do not invent project claims, metrics, quotations, or logos.",
+    "Use existing English documentation as canonical source and provide faithful French translations.",
+    "Keep this site as a documentation reader; do not imply that the framework has a CLI or automatic indexer."
+  ]
+}

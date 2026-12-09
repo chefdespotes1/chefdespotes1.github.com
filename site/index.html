@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Read the Project Memory Framework documentation in English or French.">
+    <title>Project Memory Framework — Documentation</title>
+    <link rel="stylesheet" href="./styles.css">
+    <script defer src="./content-fr.js"></script>
+    <script defer src="./app.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to documentation</a>
+    <header class="site-header">
+      <a class="brand" href="#doc=overview" aria-label="Project Memory Framework home">
+        <span>Project Memory <span class="brand-light">Framework</span></span>
+      </a>
+      <div class="header-tools">
+        <label class="search-box">
+          <span class="search-icon" aria-hidden="true"></span>
+          <span class="visually-hidden" data-i18n="searchLabel">Search documentation</span>
+          <input id="search-input" type="search" autocomplete="off" placeholder="Search the docs">
+          <kbd>⌘ K</kbd>
+        </label>
+        <div class="language-switch" role="group" aria-label="Choose language">
+          <button type="button" data-language="en" aria-pressed="true">EN</button>
+          <button type="button" data-language="fr" aria-pressed="false">FR</button>
+        </div>
+      </div>
+      <div id="search-results" class="search-results" role="status" aria-live="polite" hidden></div>
+    </header>
+
+    <div class="mobile-nav-wrap">
+      <details class="mobile-nav">
+        <summary data-i18n="browseDocs">Browse documentation</summary>
+        <nav id="mobile-doc-nav" aria-label="Documentation navigation"></nav>
+      </details>
+    </div>
+
+    <div class="page-shell">
+      <aside class="sidebar" aria-label="Documentation navigation">
+        <p class="nav-heading" data-i18n="onThisSite">On this site</p>
+        <nav id="doc-nav"></nav>
+        <div class="sidebar-note">
+          <span class="note-rule"></span>
+          <p data-i18n="sourceNote">Source code remains the source of truth. Memory is a compact cache.</p>
+        </div>
+      </aside>
+
+      <main id="main-content" class="reading-column" tabindex="-1">
+        <header class="document-header">
+          <h1 id="page-title">Project Memory Framework</h1>
+          <p id="page-lead" class="page-lead">A compact, evidence-backed memory layer for coding agents working in large repositories.</p>
+          <div class="document-actions">
+            <a id="primary-action" class="primary-link" href="#doc=schema">
+              <span data-i18n="startReading">Start reading</span>
+            </a>
+            <button id="copy-link" class="quiet-action" type="button" data-i18n="copyLink">Copy page link</button>
+          </div>
+        </header>
+        <article id="document-body" class="prose" aria-live="polite">
+          <p>Loading documentation…</p>
+        </article>
+        <nav class="page-pagination" aria-label="Documentation pages">
+          <a id="previous-page" href="#" hidden>
+            <span class="pagination-label" data-i18n="previousPage">Previous</span>
+            <span class="pagination-title"></span>
+          </a>
+          <a id="next-page" href="#doc=schema">
+            <span class="pagination-label" data-i18n="nextPage">Next</span>
+            <span class="pagination-title">Memory schema</span>
+          </a>
+        </nav>
+      </main>
+
+      <aside class="contents-rail" aria-label="On this page">
+        <p class="nav-heading" data-i18n="onThisPage">On this page</p>
+        <nav id="table-of-contents"></nav>
+      </aside>
+    </div>
+
+    <footer class="site-footer">
+      <span>Project Memory Framework</span>
+      <span data-i18n="footerNote">Documentation in English and French</span>
+      <a href="../LICENSE">MIT license</a>
+    </footer>
+
+    <noscript>
+      <section class="noscript-note">
+        <h2>Read the documentation</h2>
+        <p>This reader needs JavaScript. The original Markdown documents are available directly:</p>
+        <ul>
+          <li><a href="../README.md">Project overview</a></li>
+          <li><a href="../docs/memory-schema.md">Memory schema</a></li>
+          <li><a href="../docs/maintenance-workflow.md">Maintenance workflow</a></li>
+          <li><a href="../docs/scaling.md">Scaling</a></li>
+          <li><a href="../docs/evaluation.md">Evaluation</a></li>
+          <li><a href="../docs/agent-setup.md">Agent setup</a></li>
+        </ul>
+      </section>
+    </noscript>
+  </body>
+</html>
