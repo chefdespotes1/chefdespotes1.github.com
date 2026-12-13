@@ -34,6 +34,8 @@ In Copilot Chat, run `/create-memory` to bootstrap or refresh `.memory/` in the 
 
 Run a static server from the repository root, for example `python -m http.server 8000`, then open `http://localhost:8000/site/`. The reader provides English and French documentation, in-page navigation, and search. English Markdown remains canonical; the French translations are maintained alongside the site. See [the site guide](site/README.md).
 
+To publish on GitHub Pages, select **Deploy from a branch**, the default branch, and the repository root in Pages settings. Then open `https://<owner>.github.io/<repository>/site/`. The reader detects this project-site base path and fetches canonical English Markdown from GitHub. See [the deployment guide](site/README.md#publish-on-github-pages).
+
 ## Context levels
 
 | Level | Read when | Contents |

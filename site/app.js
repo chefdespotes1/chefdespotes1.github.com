@@ -1,4 +1,8 @@
-const ROOT_URL = new URL("../", window.location.href);
+const SITE_CONFIG = window.PMF_SITE_CONFIG || {
+  repositoryRoot: "../",
+  repositorySource: ""
+};
+const ROOT_URL = new URL(SITE_CONFIG.repositoryRoot, window.location.href);
 
 const PAGES = [
   {
@@ -170,6 +174,7 @@ function translateInterface() {
   document.querySelector(".mobile-nav").setAttribute("aria-label", UI[language].navigationLabel);
   document.querySelector(".contents-rail").setAttribute("aria-label", UI[language].onThisPage);
   document.querySelector(".page-pagination").setAttribute("aria-label", UI[language].navigationLabel);
+  document.getElementById("license-link").href = new URL("LICENSE", ROOT_URL).href;
   document.querySelectorAll("[data-language]").forEach((button) => {
     button.setAttribute("aria-pressed", String(button.dataset.language === language));
   });
@@ -209,7 +214,7 @@ function getMarkdown(page) {
 
   const request = language === "fr"
     ? Promise.resolve(window.FRENCH_DOCS[page.id])
-    : fetch(new URL(page.source, ROOT_URL)).then((response) => {
+    : fetch(new URL(page.source, SITE_CONFIG.markdownSource || ROOT_URL)).then((response) => {
         if (!response.ok) throw new Error(`Could not load ${page.source}: ${response.status}`);
         return response.text();
       });
@@ -251,6 +256,15 @@ function resolveMarkdownLink(page, target) {
   if (match) {
     const section = resolved.hash ? `&section=${encodeURIComponent(decodeURIComponent(resolved.hash.slice(1)))}` : "";
     return `#doc=${encodeURIComponent(match.id)}${section}`;
+  }
+  if (SITE_CONFIG.repositorySource) {
+    const repositoryRootPath = new URL("./", ROOT_URL).pathname;
+    if (!resolved.pathname.startsWith(repositoryRootPath)) return "#";
+    const relativePath = resolved.pathname.slice(repositoryRootPath.length);
+    const sourceUrl = new URL(relativePath, SITE_CONFIG.repositorySource);
+    sourceUrl.search = resolved.search;
+    sourceUrl.hash = resolved.hash;
+    return sourceUrl.href;
   }
   return resolved.href;
 }

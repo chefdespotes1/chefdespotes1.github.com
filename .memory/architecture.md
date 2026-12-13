@@ -24,7 +24,7 @@
 
 ## Boundaries
 
-- There is no application backend, database, or automatic indexer in this repository. `site/` is a static client-side reader that fetches the repository's Markdown files.
+- There is no application backend, database, or automatic indexer in this repository. `site/` is a static client-side reader that fetches repository Markdown locally or from GitHub on `github.io`.
 - Memory is derived and can be rebuilt; it must not be used as proof when source is available.
 - A consumer repository may add automated indexing separately, but that is outside this framework's implementation.
 
