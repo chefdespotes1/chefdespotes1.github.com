@@ -24,7 +24,7 @@ Maintain documentation that explains use and verified behavior without duplicati
 
 ## Memory update triggers
 
-Update `.memory/features.md` or documentation indexes only if verified feature behavior, public workflow, or a referenced path changes.
+Update `.github/memory/features.md` or documentation indexes only if verified feature behavior, public workflow, or a referenced path changes.
 
 ## Guardrails
 

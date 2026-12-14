@@ -18,7 +18,7 @@ Coordinate task scope, dependencies, and completion evidence. Do not replace sou
 
 ## Token discipline
 
-- Start with `.memory/project.md`; follow only relevant links and indexes.
+- Start with `.github/memory/project.md`; follow only relevant links and indexes.
 - Do not reread project-wide context that is already current and sufficient.
 - Keep plans and status summaries concise; link to evidence rather than restating it.
 

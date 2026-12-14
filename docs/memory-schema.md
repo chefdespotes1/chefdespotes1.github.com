@@ -6,7 +6,7 @@ Memory is a compact, disposable cache that saves repeated discovery. Current sou
 
 ## Four context levels
 
-1. **Project:** `.memory/project.md` is the short router. Keep it to identity, boundaries, source hierarchy, and pointers.
+1. **Project:** `.github/memory/project.md` is the short router. Keep it to identity, boundaries, source hierarchy, and pointers.
 2. **Topics:** architecture and features explain stable structure and behavior. Decisions, conventions, dependencies, roadmap, and changelog provide focused supporting context.
 3. **Indexes:** cache files map a concept to source paths and locators. Read only the index relevant to the task.
 4. **Source:** inspect implementation only when necessary to verify behavior, resolve uncertainty, or make a change.

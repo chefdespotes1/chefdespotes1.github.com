@@ -4,7 +4,7 @@ Task: [paste the concrete task]
 
 Build the minimum reliable context:
 
-1. Read `.memory/project.md`.
+1. Read `.github/memory/project.md`.
 2. Identify the relevant feature/architecture notes and one or more matching indexes.
 3. Verify only task-critical or stale facts in source.
 4. Return a compact context brief containing verified facts, source pointers, unknowns, and the next relevant files to inspect.

@@ -2,7 +2,7 @@
 
 These portable Markdown guides define roles and operating rules. Client-specific discovery formats vary; see [agent setup](../../docs/agent-setup.md) before adapting them to an agent runtime.
 
-For Copilot Chat prompt commands, see [`../prompts/`](../prompts/). In particular, `/create-memory` bootstraps or refreshes the current repository's `.memory/`.
+For Copilot Chat prompt commands, see [`../prompts/`](../prompts/). In particular, `/create-memory` bootstraps or refreshes the current repository's `.github/memory/`.
 
 - [Project Manager](project-manager.md)
 - [Architect](architect.md)

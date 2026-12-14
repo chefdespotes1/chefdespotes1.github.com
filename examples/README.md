@@ -4,6 +4,6 @@
 
 - [`sample-project/README.md`](sample-project/README.md): project scope.
 - [`sample-project/src/`](sample-project/src/): minimal implementation.
-- [`sample-project/.memory/`](sample-project/.memory/): compressed notes citing that implementation.
+- [`sample-project/.github/memory/`](sample-project/.github/memory/): compressed notes citing that implementation.
 
 The example is intentionally small. It demonstrates structure and evidence, not token reduction or large-repository performance.

@@ -24,7 +24,7 @@ Explain and evolve system structure using evidence from the current implementati
 
 ## Memory update triggers
 
-Update `.memory/architecture.md` and the affected module/service/data indexes when a verified component boundary or dependency changes. Cite implementation and configuration evidence.
+Update `.github/memory/architecture.md` and the affected module/service/data indexes when a verified component boundary or dependency changes. Cite implementation and configuration evidence.
 
 ## Guardrails
 

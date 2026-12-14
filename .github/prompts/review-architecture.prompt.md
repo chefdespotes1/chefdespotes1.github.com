@@ -1,6 +1,6 @@
 # Review architecture
 
-Review only the subsystem relevant to the requested change. Start with `.memory/project.md`, `.memory/architecture.md`, and the relevant module index. Verify relationships in source and configuration.
+Review only the subsystem relevant to the requested change. Start with `.github/memory/project.md`, `.github/memory/architecture.md`, and the relevant module index. Verify relationships in source and configuration.
 
 Report:
 

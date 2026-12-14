@@ -6,11 +6,11 @@
       "fact": "The project is Project Memory Framework; it is a Markdown-first memory layer and has no current web runtime."
     },
     {
-      "source": ".memory/project.md:7-9",
+      "source": ".github/memory/project.md:7-9",
       "fact": "The project currently documents itself as portable Markdown with no runtime."
     },
     {
-      "source": ".memory/cache/files-index.md:5-12",
+      "source": ".github/memory/cache/files-index.md:5-12",
       "fact": "Existing docs, templates, prompts, and memory files are the documentation content and navigation evidence."
     },
     {

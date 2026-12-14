@@ -1,12 +1,12 @@
 # Project context rules
 
-The repository's code and authoritative existing documentation are the source of truth. `.memory/` is a compact, derived cache for navigation and stable facts; it is not a specification and may be stale.
+The repository's code and authoritative existing documentation are the source of truth. `.github/memory/` is a compact, derived cache for navigation and stable facts; it is not a specification and may be stale.
 
 ## Read in this order
 
-1. Read `.memory/project.md` when project context is needed.
-2. Follow its pointers to `.memory/architecture.md`, `.memory/features.md`, and applicable decision or convention notes.
-3. Check the relevant `.memory/cache/*-index.md` before opening a file or revisiting a directory.
+1. Read `.github/memory/project.md` when project context is needed.
+2. Follow its pointers to `.github/memory/architecture.md`, `.github/memory/features.md`, and applicable decision or convention notes.
+3. Check the relevant `.github/memory/cache/*-index.md` before opening a file or revisiting a directory.
 4. Read the smallest necessary source range to verify behavior or resolve missing, stale, or conflicting evidence.
 
 Do not scan the repository or read all memory files by default. If a memory file is absent or unhelpful, say so and use a narrow search. Avoid repeated searches for context already captured by a verified memory entry.
@@ -22,6 +22,7 @@ Do not scan the repository or read all memory files by default. If a memory file
 ## Change discipline
 
 - Make the requested code change without unrelated edits.
+- Do not create or modify files intended for download. Provide their contents in the conversation instead, unless the user explicitly requests file creation or modification.
 - Update only the memory sections and indexes affected by verified changes. Do not regenerate the entire memory or rewrite unrelated documentation.
 - Prefer short pointers and stable architectural facts over source excerpts, full signatures, or duplicated documentation.
 - Do not remove uncertainty by guessing. State what could not be verified and what evidence would be required.

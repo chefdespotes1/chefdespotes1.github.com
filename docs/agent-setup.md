@@ -7,7 +7,7 @@
 3. Keep empty or unknown areas explicitly labeled. Do not copy the example project's features or components into the target.
 4. Adapt agent guides to the tools and review policies actually available in your environment.
 5. Start with one task: follow the memory-first workflow, then update only facts affected by verified changes.
-6. In Copilot Chat, run `/create-memory` to bootstrap or refresh the current repository's `.memory/` using the included prompt.
+6. In Copilot Chat, run `/create-memory` to bootstrap or refresh the current repository's `.github/memory/` using the included prompt.
 
 ## Portability
 

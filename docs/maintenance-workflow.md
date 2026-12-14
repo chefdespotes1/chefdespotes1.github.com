@@ -3,7 +3,7 @@
 ## Before a task
 
 1. Determine whether the request needs project context. For isolated general questions, avoid loading irrelevant memory.
-2. Read `.memory/project.md`.
+2. Read `.github/memory/project.md`.
 3. Follow only the relevant topic pointers and one or more matching indexes.
 4. Check the freshness and evidence status of any fact that affects the answer.
 5. Search for a symbol or path before opening files. Read only the smallest useful source range.

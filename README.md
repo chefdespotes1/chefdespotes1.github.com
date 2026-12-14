@@ -8,11 +8,7 @@ The framework helps an agent answer a specific question by consulting a small pr
 
 ## What is included
 
-- `.memory/`: layered project memory and navigation indexes.
-- `.github/copilot-instructions.md`: repository-wide operating rules.
-- `.github/agents/`: six role guides.
-- `.github/skills/`: focused, reusable workflows.
-- `.github/prompts/`: eight task prompts, including the `/create-memory` command.
+- `.github/`: Copilot resources in one place, including project memory, instructions, agents, skills, and prompts.
 - `templates/`: reusable memory formats.
 - `examples/`: a small source project and its evidence-backed memory.
 - `docs/`: setup, update, scaling, and measurement guidance.
@@ -21,14 +17,14 @@ The framework helps an agent answer a specific question by consulting a small pr
 
 ## Quick start
 
-1. Copy `.memory/`, `.github/`, `templates/`, and `docs/` into your repository. Merge with existing instructions rather than overwriting them.
+1. Copy `.github/`, `templates/`, and `docs/` into your repository. Merge with existing instructions rather than overwriting them.
 2. Read [the global instructions](.github/copilot-instructions.md) and [the operating workflow](docs/maintenance-workflow.md).
-3. Replace the starter memory with facts verified against your code or existing authoritative documentation. Begin with `.memory/project.md`; leave unknowns explicitly unknown.
+3. Replace the starter memory with facts verified against your code or existing authoritative documentation. Begin with `.github/memory/project.md`; leave unknowns explicitly unknown.
 4. Populate only indexes relevant to the project. Every factual entry must point to a source path and a symbol, section, or other useful locator.
 5. In each task, identify the requested change, consult the memory entry points, and read source only where the memory is missing, stale, or insufficient.
 6. When verified facts change, update only affected memory sections and indexes in the same change as the code where practical.
 
-In Copilot Chat, run `/create-memory` to bootstrap or refresh `.memory/` in the current repository. The command performs a best-effort, evidence-backed discovery pass; it is not an automated file indexer and will report areas it could not verify. For a guided task-specific context brief, use [the rebuild-context prompt](.github/prompts/rebuild-context.prompt.md), then [the memory update prompt](.github/prompts/update-memory.prompt.md).
+In Copilot Chat, run `/create-memory` to bootstrap or refresh `.github/memory/` in the current repository. The command performs a best-effort, evidence-backed discovery pass; it is not an automated file indexer and will report areas it could not verify. For a guided task-specific context brief, use [the rebuild-context prompt](.github/prompts/rebuild-context.prompt.md), then [the memory update prompt](.github/prompts/update-memory.prompt.md).
 
 ## Documentation website
 
@@ -40,9 +36,9 @@ To publish on GitHub Pages, select **Deploy from a branch**, the default branch,
 
 | Level | Read when | Contents |
 |---|---|---|
-| 1 | Every task, unless the user asks an isolated question that needs no project context | `.memory/project.md` |
-| 2 | The task touches a subsystem or product behavior | `.memory/architecture.md`, `.memory/features.md`, and relevant decision/convention notes |
-| 3 | Locating a file, service, route, table, command, or module | Relevant `.memory/cache/*-index.md` only |
+| 1 | Every task, unless the user asks an isolated question that needs no project context | `.github/memory/project.md` |
+| 2 | The task touches a subsystem or product behavior | `.github/memory/architecture.md`, `.github/memory/features.md`, and relevant decision/convention notes |
+| 3 | Locating a file, service, route, table, command, or module | Relevant `.github/memory/cache/*-index.md` only |
 | 4 | Evidence is missing, stale, ambiguous, or implementation details matter | Narrow source files and authoritative docs identified by the index |
 
 Do not read all four levels by default. Stop as soon as the evidence is sufficient.
@@ -83,7 +79,7 @@ Without a machine-readable incremental indexer, creation and broad refreshes sti
 
 ## Repository map
 
-See [the files index](.memory/cache/files-index.md) for a concise navigation map. More detail about roles and workflows is in [the documentation index](docs/README.md).
+See [the files index](.github/memory/cache/files-index.md) for a concise navigation map. More detail about roles and workflows is in [the documentation index](docs/README.md).
 
 ## Contributing
 
